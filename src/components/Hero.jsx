@@ -24,7 +24,7 @@ const Hero = () => {
               Mohamed DAOUD
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-2">
-              Étudiant
+              Étudiant en Master 2 Programmation, Sûreté et Sécurité.
             </p>
             <p className="text-base sm:text-lg text-gray-400 mb-8 sm:mb-10">
               Développeur Fullstack
