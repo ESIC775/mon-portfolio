@@ -23,7 +23,7 @@ const Header = () => {
             to="/"
             className={`${
               isActive("/") ? "text-blue-400" : "text-gray-300"
-            } hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
+            } 'hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
           >
             Accueil
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 group-hover:w-full transition-all duration-300"></span>
@@ -32,7 +32,7 @@ const Header = () => {
             to="/apropos"
             className={`${
               isActive("/apropos") ? "text-blue-400" : "text-gray-300"
-            } hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
+            } 'hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
           >
             A propos
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 group-hover:w-full transition-all duration-300"></span>
@@ -41,7 +41,7 @@ const Header = () => {
             to="/formation"
             className={`${
               isActive("/formation") ? "text-blue-400" : "text-gray-300"
-            } hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
+            } 'hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
           >
             Formation
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 group-hover:w-full transition-all duration-300"></span>
@@ -50,7 +50,7 @@ const Header = () => {
             to="/experiences"
             className={`${
               isActive("/experiences") ? "text-blue-400" : "text-gray-300"
-            } hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
+            } 'hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
           >
             Experiences
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 group-hover:w-full transition-all duration-300"></span>
@@ -59,7 +59,7 @@ const Header = () => {
             to="/projets"
             className={`${
               isActive("/projets") ? "text-blue-400" : "text-gray-300"
-            } hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
+            } 'hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
           >
             Projets
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 group-hover:w-full transition-all duration-300"></span>
@@ -68,7 +68,7 @@ const Header = () => {
             to="/contact"
             className={`${
               isActive("/contact") ? "text-blue-400" : "text-gray-300"
-            } hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
+            } 'hover:text-white hover:text-blue-400 transition-colors duration-300 font-medium relative group`}
           >
             Contact
             <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-400 to-purple-500 group-hover:w-full transition-all duration-300"></span>
@@ -130,7 +130,7 @@ const Header = () => {
                   : "text-gray-300"
               } hover:text-blue-400 transition-colors duration-300 font-medium py-2 px-4 rounded-lg hover:bg-gray-800/50`}
             >
-              A propos
+              À propos
             </Link>
             <Link
               to="/resumer"
@@ -152,7 +152,7 @@ const Header = () => {
                   : "text-gray-300"
               } hover:text-blue-400 transition-colors duration-300 font-medium py-2 px-4 rounded-lg hover:bg-gray-800/50`}
             >
-              Experiences
+              Expériences
             </Link>
             <Link
               to="/projets"

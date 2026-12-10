@@ -21,7 +21,7 @@ const Hero = () => {
           {/* Left side - Text content */}
           <div className="animate-fadeInUp motion-reduce:animate-none">
             <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 mb-4 sm:mb-6 py-2 leading-tight">
-              Mohamed Daoud
+              Mohamed DAOUD
             </h1>
             <p className="text-lg sm:text-xl md:text-2xl text-gray-300 mb-2">
               Étudiant
